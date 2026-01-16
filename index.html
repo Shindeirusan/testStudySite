@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <button class="nav-button" onclick="handleNavigation('home')">Home</button>
+            <button class="nav-button" onclick="handleNavigation('play')">Play</button>
+            <button class="nav-button" onclick="handleNavigation('profile')">Profile</button>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Welcome to Math Site</h1>
+        <p>Content goes here...</p>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://via.placeholder.com/300x200" alt="Математика">
+                <div class="image-caption">Математика</div>
+            </div>
+            <div class="image-card">
+                <img src="https://via.placeholder.com/300x200" alt="Литература">
+                <div class="image-caption">Литература</div>
+            </div>
+            <div class="image-card">
+                <img src="https://via.placeholder.com/300x200" alt="Физика">
+                <div class="image-caption">Физика</div>
+            </div>
+            <div class="image-card">
+                <img src="https://via.placeholder.com/300x200" alt="Химия">
+                <div class="image-caption">Химия</div>
+            </div>
+            <div class="image-card">
+                <img src="https://via.placeholder.com/300x200" alt="История">
+                <div class="image-caption">История</div>
+            </div>
+            <div class="image-card">
+                <img src="https://via.placeholder.com/300x200" alt="Биология">
+                <div class="image-caption">Биология</div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function handleNavigation(page) {
+            console.log(`Navigating to ${page}`);
+            // Add your navigation logic here
+        }
+    </script>
+</body>
+</html>
